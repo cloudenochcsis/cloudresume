@@ -6,15 +6,15 @@ export const metadata: Metadata = {
   title: 'Enoch Ayivor | Cloud & DevOps Engineer',
   description:
     'Cloud & DevOps Engineer specializing in AWS cloud infrastructure, Kubernetes platforms, modular Terraform, and declarative GitOps delivery pipelines.',
-  metadataBase: new URL('https://cloudenochcsis.github.io'),
+  metadataBase: new URL('https://cloudenochcsis.github.io/cloudresume/'),
   alternates: {
-    canonical: '/',
+    canonical: './',
   },
   openGraph: {
     title: 'Enoch Ayivor | Cloud & DevOps Engineer',
     description:
       'Cloud & DevOps Engineer specializing in AWS cloud infrastructure, Kubernetes platforms, modular Terraform, and declarative GitOps delivery pipelines.',
-    url: 'https://cloudenochcsis.github.io',
+    url: 'https://cloudenochcsis.github.io/cloudresume/',
     siteName: 'Enoch Ayivor Portfolio',
     locale: 'en_US',
     type: 'profile',

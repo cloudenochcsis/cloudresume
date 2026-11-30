@@ -36,6 +36,8 @@ describe('Hero', () => {
       'href',
       'https://learn.microsoft.com/en-us/users/enochayivor-0815/credentials/f46a46b56d4133fb'
     );
+    expect(screen.queryByText('CKA')).not.toBeInTheDocument();
+    expect(screen.queryByText('Terraform Pro (002)')).not.toBeInTheDocument();
   });
 
   it('renders primary contact CTA and social links', () => {

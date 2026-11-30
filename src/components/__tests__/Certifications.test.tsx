@@ -35,11 +35,22 @@ describe('Certifications', () => {
     );
   });
 
-  it('never renders unverifiable certification claims', () => {
+  it('renders planned exams as in progress without verification links', () => {
     render(<Certifications />);
 
-    expect(screen.queryByText(/CKA/i)).not.toBeInTheDocument();
-    expect(screen.queryByText(/Kubernetes Administrator/i)).not.toBeInTheDocument();
+    expect(
+      screen.getByText('Certified Kubernetes Administrator (CKA)')
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText('HashiCorp Certified: Terraform Infrastructure Engineer Professional (002)')
+    ).toBeInTheDocument();
+    expect(screen.getAllByText('In Progress').length).toBeGreaterThanOrEqual(2);
+    expect(
+      screen.queryByRole('link', { name: /Certified Kubernetes Administrator/i })
+    ).not.toBeInTheDocument();
+    expect(
+      screen.queryByRole('link', { name: /Terraform Infrastructure Engineer Professional/i })
+    ).not.toBeInTheDocument();
     expect(screen.queryByText(/DevOps Engineer Expert/i)).not.toBeInTheDocument();
   });
 });

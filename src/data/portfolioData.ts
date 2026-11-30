@@ -2,7 +2,8 @@ export interface Certification {
   name: string;
   issuer: string;
   badge: string;
-  href: string;
+  href?: string;
+  status?: 'verified' | 'in-progress';
   issueDate?: string;
 }
 
@@ -162,24 +163,40 @@ export const certifications: Certification[] = [
     issuer: 'Amazon Web Services',
     badge: 'AWS SAA-C03',
     href: 'https://www.credly.com/badges/193050a7-1625-4d8e-b77d-26d2fe8dd1e2/linked_in_profile',
+    status: 'verified',
   },
   {
     name: 'HashiCorp Certified: Terraform Associate',
     issuer: 'HashiCorp',
     badge: 'Terraform Associate',
     href: 'https://www.credly.com/badges/59645601-fc1c-42a8-b95b-4fbf3c499ef6/linked_in_profile',
+    status: 'verified',
   },
   {
     name: 'Microsoft Certified: Azure Administrator Associate',
     issuer: 'Microsoft',
     badge: 'Azure AZ-104',
     href: 'https://learn.microsoft.com/en-us/users/enochayivor-0815/credentials/f46a46b56d4133fb',
+    status: 'verified',
   },
   {
     name: 'OpenSRE Core Contributor',
     issuer: 'Tracer-Cloud / OpenSRE',
     badge: '13 Merged PRs',
     href: 'https://github.com/Tracer-Cloud/opensre/pulls?q=is%3Apr+is%3Amerged+author%3Acloudenochcsis',
+    status: 'verified',
+  },
+  {
+    name: 'Certified Kubernetes Administrator (CKA)',
+    issuer: 'Cloud Native Computing Foundation (CNCF)',
+    badge: 'CKA',
+    status: 'in-progress',
+  },
+  {
+    name: 'HashiCorp Certified: Terraform Infrastructure Engineer Professional (002)',
+    issuer: 'HashiCorp',
+    badge: 'Terraform Pro (002)',
+    status: 'in-progress',
   },
 ];
 
@@ -295,18 +312,23 @@ export const additionalProjects: AdditionalProjectData[] = [
     id: 'cloud-enoch-platform',
     title: 'Cloud Enoch Portfolio Platform',
     problem:
-      'Most engineering portfolios are static brochure sites disconnected from the engineer’s real-world delivery, observability, and deployment practices.',
+      'Most engineering portfolios are static brochure sites disconnected from the engineer’s real-world delivery, testing, and deployment automation practices.',
     approach:
-      'Constructed this portfolio platform as an active DevOps artifact: React frontend, Python FastAPI microservice, and MongoDB persistence layer behind an Nginx reverse proxy. Continuous integration tests, lints, and builds container images on CircleCI before automated deployment.',
+      'Built this portfolio as an automated GitOps artifact using Next.js 14 static export (`output: export`), TypeScript, and Tailwind CSS, backed by Jest component testing and GitHub Actions workflows deploying continuously to GitHub Pages.',
     demonstrates:
-      'Full-stack cloud delivery: frontend implementation, containerized backend services, automated CI/CD pipelines, and server runtime management within a single repository.',
-    tags: ['React', 'FastAPI', 'CircleCI', 'Docker', 'MongoDB', 'Nginx', 'Python'],
-    architectureSummary: 'CircleCI CI/CD → Docker Image Build → Nginx Reverse Proxy → React + FastAPI + Mongo',
+      'Automated static site engineering, TypeScript UI architecture, component test coverage, and zero-touch GitHub Pages CI/CD delivery.',
+    tags: ['Next.js 14', 'TypeScript', 'Tailwind CSS', 'Jest', 'GitHub Actions', 'GitHub Pages'],
+    architectureSummary: 'GitHub Push → GitHub Actions (Install, Jest Test, Next.js Static Export) → GitHub Pages',
     links: [
       {
         label: 'View code',
         href: 'https://github.com/cloudenochcsis/cloudresume',
         type: 'code',
+      },
+      {
+        label: 'Live site',
+        href: 'https://cloudenochcsis.github.io/cloudresume/',
+        type: 'live',
       },
     ],
   },

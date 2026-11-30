@@ -3,6 +3,10 @@ import { personalInfo, certifications } from '../data/portfolioData';
 import { ExternalLinkIcon, GitHubIcon, LinkedInIcon, MailIcon, ShieldCheckIcon, TerminalIcon } from './icons/Icons';
 
 export const Hero: React.FC = () => {
+  const verifiedCertifications = certifications.filter(
+    (cert) => cert.status !== 'in-progress' && Boolean(cert.href)
+  );
+
   return (
     <section className="relative pt-12 pb-16 border-b border-terminal-800" aria-label="Introduction and Overview">
       {/* Background Subtle Infra Grid */}
@@ -52,7 +56,7 @@ export const Hero: React.FC = () => {
             Verified Certifications
           </div>
           <div className="flex flex-wrap gap-3">
-            {certifications.map((cert) => (
+            {verifiedCertifications.map((cert) => (
               <a
                 key={cert.badge}
                 href={cert.href}
