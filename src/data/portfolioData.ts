@@ -88,12 +88,22 @@ export interface EducationEntry {
   field: string;
   description: string;
   highlight?: string;
+  period?: string;
 }
 
 export const educationData: EducationEntry[] = [
   {
+    degree: 'Doctoral Researcher in Information Systems',
+    field: 'Information Systems',
+    period: '2023 — Present',
+    description:
+      'Advanced doctoral research focusing on distributed cloud architectures, systems reliability, observability frameworks, and empirical evaluation of cloud-native infrastructure.',
+    highlight: 'Doctoral research advancing distributed systems architecture and resilient infrastructure platforms.',
+  },
+  {
     degree: 'MS in Information Systems',
     field: 'Information Systems',
+    period: '2021 — 2023',
     description:
       'Advanced distributed systems architecture, enterprise software engineering, database design, and empirical information systems evaluation.',
     highlight: 'Master of Science with focus on distributed architectures and enterprise systems engineering.',
@@ -101,6 +111,7 @@ export const educationData: EducationEntry[] = [
   {
     degree: 'BSc in Computer Science and Information Technology',
     field: 'Computer Science and Information Technology',
+    period: '2017 — 2021',
     description:
       'Core foundations of computer systems, data structures, algorithms, operating systems, networking protocols, and systems programming.',
     highlight: 'Bachelor of Science foundation spanning operating systems, network topologies, and software engineering.',
@@ -127,7 +138,7 @@ export const personalInfo = {
   valueProp:
     'I design, automate, and operate reliable cloud infrastructure on AWS and Azure with Kubernetes, modular Terraform, and declarative GitOps pipelines.',
   supportingCopy:
-    'I’m Enoch Ayivor, a Cloud DevOps Engineer specializing in AWS, Kubernetes platforms, modular Terraform, declarative GitOps, observability, and cloud infrastructure automation. Former Cloud Team Lead at Crowdbotics managing customer cloud environments.',
+    'I’m Enoch Ayivor, a Cloud DevOps Engineer and Doctoral Researcher in Information Systems specializing in AWS, Kubernetes platforms, modular Terraform, declarative GitOps, observability, and cloud infrastructure automation. Former Cloud Team Lead at Crowdbotics managing customer cloud environments.',
   secondaryBio:
     'Hands-on expertise leading cloud teams at Crowdbotics managing multi-tenant customer environments, backed by an MS in Information Systems and a BSc in Computer Science and Information Technology.',
   email: 'cloudenochcsis@gmail.com',
@@ -237,8 +248,7 @@ export const featuredProject: FeaturedProjectData = {
       type: 'terraform',
     },
   ],
-  hashnodeUrl:
-    'https://cloudenoch.hashnode.dev/automating-microservice-deployments-using-terraform-github-actions-and-argocd',
+  hashnodeUrl: 'https://cloudenoch.hashnode.dev/',
   githubAppUrl: 'https://github.com/cloudenochcsis/cloudresume',
   githubK8sUrl: 'https://github.com/cloudenochcsis/opentelemetry-k8s-manifests',
   githubTerraformUrl: 'https://github.com/cloudenochcsis/opentelemetry-k8s-terraform',
@@ -359,7 +369,7 @@ export const experienceData: ExperienceEntry[] = [
     role: 'Infrastructure & Systems Engineer',
     organization: 'Enterprise Systems & Networks',
     company: 'Enterprise Systems & Networks',
-    location: 'Cape Town, South Africa',
+    location: 'Remote',
     period: '2019 — 2021',
     type: 'Full-time',
     summary:
@@ -421,8 +431,8 @@ export const writingAndResearch = {
         'A blueprint for structuring infrastructure repositories and application manifests to achieve immutable, self-healing deployments.',
       date: 'Jan 2025',
       readTime: '8 min read',
-      href: 'https://cloudenoch.hashnode.dev/automating-microservice-deployments-using-terraform-github-actions-and-argocd',
-      url: 'https://cloudenoch.hashnode.dev/automating-microservice-deployments-using-terraform-github-actions-and-argocd',
+      href: 'https://cloudenoch.hashnode.dev/',
+      url: 'https://cloudenoch.hashnode.dev/',
       tags: ['GitOps', 'Terraform', 'ArgoCD', 'Kubernetes'],
       publishedOn: 'Cloud Enoch on Hashnode',
     },
@@ -435,8 +445,8 @@ export const writingAndResearch = {
         'Practical guide on context propagation, OpenTelemetry Collector topologies, and correlating traces with Grafana dashboards.',
       date: 'Nov 2024',
       readTime: '10 min read',
-      href: 'https://cloudenoch.hashnode.dev/deploying-node-js-applications-on-minikube-and-aws-eks',
-      url: 'https://cloudenoch.hashnode.dev/deploying-node-js-applications-on-minikube-and-aws-eks',
+      href: 'https://cloudenoch.hashnode.dev/',
+      url: 'https://cloudenoch.hashnode.dev/',
       tags: ['OpenTelemetry', 'Grafana', 'Observability'],
       publishedOn: 'Cloud Enoch on Hashnode',
     },
